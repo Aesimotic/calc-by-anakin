@@ -98,7 +98,7 @@ calc-by-anakin/
 **Anakin Carroll** – IT support and web development, Bendigo, Victoria
 
 - Portfolio: [aesimotic.cc](https://aesimotic.cc/)
-- LinkedIn: [anakin-carroll](https://www.linkedin.com/in/anakin-carroll-6679232b1/)
+- LinkedIn: [anakincarroll](https://www.linkedin.com/in/anakincarroll)
 
 ## Licence
 
